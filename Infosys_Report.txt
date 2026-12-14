@@ -1,0 +1,8 @@
+PLACEMENT ELIGIBILITY REPORT
+Company: Infosys
+--------------------------------
+Roll No      Name                   CGPA       Backlogs  
+101          Rahul Sharma           8.50       0         
+102          Aman Verma             7.80       1         
+103          Priya Singh            9.20       0         
+105          Rohit Kumar            8.00       0         
